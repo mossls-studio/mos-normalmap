@@ -1,0 +1,67 @@
+{
+  "category": {
+    "zh": "MOS 视效",
+    "en": "MOS VFX"
+  },
+  "name": {
+    "zh": "mos_法线贴图",
+    "en": "mos_normalmap"
+  },
+  "description": {
+    "zh": "将灰度高度图/深度图转换为切线空间法线贴图，支持高斯预平滑（消除 8-bit 阶梯噪点）、Scharr/Sobel/Prewitt 卷积核、OpenGL/DirectX 轴翻转、Z 轴缩放、边界模式与预乘 Alpha 保留。",
+    "en": "Converts grayscale height/depth maps into tangent-space normal maps with Gaussian pre-smoothing (eliminating 8-bit stair-step noise), Scharr/Sobel/Prewitt kernels, OpenGL/DirectX axis flips, Z scale, wrap modes, and premultiplied alpha preservation."
+  },
+  "groups": {
+    "高度源与平滑": { "zh": "高度源与平滑", "en": "Height Source & Smooth" },
+    "法线计算": { "zh": "法线计算", "en": "Normal Generation" },
+    "坐标轴方向": { "zh": "坐标轴方向", "en": "Axis Orientation" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "source_channel": {
+      "name": { "zh": "高度源通道", "en": "Source Channel" },
+      "options": {
+        "zh": ["亮度", "Alpha", "R", "G", "B"],
+        "en": ["Luminance", "Alpha", "Red", "Green", "Blue"]
+      }
+    },
+    "pre_smooth": {
+      "name": { "zh": "预平滑 px", "en": "Pre-Smooth px" }
+    },
+    "invert_height": {
+      "name": { "zh": "反转高度", "en": "Invert Height" }
+    },
+    "strength": {
+      "name": { "zh": "法线强度", "en": "Strength" }
+    },
+    "kernel": {
+      "name": { "zh": "渐变卷积核", "en": "Kernel" },
+      "options": {
+        "zh": ["Scharr", "Sobel", "Prewitt"],
+        "en": ["Scharr", "Sobel", "Prewitt"]
+      }
+    },
+    "z_scale": {
+      "name": { "zh": "Z 轴缩放", "en": "Z Scale" }
+    },
+    "wrap_mode": {
+      "name": { "zh": "边界模式", "en": "Wrap Mode" },
+      "options": {
+        "zh": ["边缘延展 (Clamp)", "镜像反射 (Mirror)", "平铺重复 (Repeat)"],
+        "en": ["Clamp", "Mirror", "Repeat"]
+      }
+    },
+    "flip_x": {
+      "name": { "zh": "翻转 X", "en": "Flip X" }
+    },
+    "flip_y": {
+      "name": { "zh": "翻转 Y (DirectX)", "en": "Flip Y (DirectX)" }
+    },
+    "preserve_alpha": {
+      "name": { "zh": "保留 Alpha", "en": "Preserve Alpha" }
+    },
+    "mix": {
+      "name": { "zh": "混合 %", "en": "Mix %" }
+    }
+  }
+}
